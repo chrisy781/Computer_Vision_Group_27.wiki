@@ -22,6 +22,22 @@ At the end, results in testing performance are compared between the orginial (Op
 
 
 ## Method
+In this method section the follow three aspects are described: our chosen network YoloV4, training using the tiled technique and finally training tactic using blurred golf balls is described.
+
+###YoloV4 (Darknet)
+Starting of this project we had to choose a neural network in order to create a detection method that would be most suitable for detecting golf balls on a driving range. During starting phase of this project we have examined the following networks: ResNet-50, ResNet-18, RefineDet, SNIPER and the Darknet (YoloV4) network because ... REASONS + SOURCE HERE
+
+Eventually the Darknet (YoloV4) network was choosen beccause of the following reasons
+1. Easy Google Colab Intergration
+Training a network as a student is often a challenge since oftentimes you have limited computational power at your disposal. This is where Google Colab comes in handy since they allow users to make use of their GPU's for free (albeit for a limited continuous time of serveral hours per run of your training). When selecting a network for this project, an easy to integrate network was preferred by us.
+
+2. A lot of community support/engagement
+When using neural networks there are a lot of factors that may form timing consuming challenges, examples include:
+* The network being build using different -possible more unfamiliar - programming languages such as Caffe or C++.
+* Limitted reproduction possibilities or explanation on how to train the network, save the weights or what format of labels to use
+* Other unforseen errors
+
+Reasons like these made us also take into account the amount of community support/engagement. In this area Darknet (YoloV4) realy stood out and we where able to find the following great blog post: SOURSE HERE 
 
 
 
