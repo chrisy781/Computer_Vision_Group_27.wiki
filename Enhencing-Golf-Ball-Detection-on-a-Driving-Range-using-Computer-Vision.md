@@ -39,6 +39,9 @@ When using neural networks there are a lot of factors that may form timing consu
 
 Reasons like these made us also take into account the amount of community support/engagement. In this area Darknet (YoloV4) realy stood out and we where able to find the following great blog post: SOURSE HERE 
 
+In short we made the YoloV4 network train and work by taking the following steps:
+1. 
+
 
 
 ## Results
