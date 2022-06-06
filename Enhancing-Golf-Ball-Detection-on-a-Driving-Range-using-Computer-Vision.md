@@ -63,6 +63,9 @@ YoloV4 itself comes with data augmentation as well. It makes use of the followin
 1. CutMix
 2. Mosaic data augmentation
 
+![CutMix](/figures/cutmix.png)
+*Figure 1: CutMix data augmentation example [8]*
+
 **For the detector (region proposal network)[1]:**
 1. Self-Adversarial Training
 2. Mosaic data augmentation
@@ -90,3 +93,4 @@ Filter out the golf balls with small bounding boxes from the original training d
 5. Singh, B., & Davis, L. S. (2018). An analysis of scale invariance in object detection snip. In Proceedings of the IEEE conference on computer vision and pattern recognition (pp. 3578-3587).
 6. Singh, B., Najibi, M., & Davis, L. S. (2018). Sniper: Efficient multi-scale training. Advances in neural information processing systems, 31
 7. https://techzizou.com/train-a-custom-yolov4-detector-using-google-colab-tutorial-for-beginners/
+8. Yun, S., Han, D., Oh, S. J., Chun, S., Choe, J., & Yoo, Y. (2019). Cutmix: Regularization strategy to train strong classifiers with localizable features. In Proceedings of the IEEE/CVF international conference on computer vision (pp. 6023-6032).
